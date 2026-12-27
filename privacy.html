@@ -3,49 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1b1440">
+<meta name="theme-color" content="#060409">
 <title>Exoplanet: Privacy Policy</title>
 <link rel="icon" type="image/png" href="favicon.png?v=036f3c70">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=432a2573">
 <style>
-:root{color-scheme:dark;--serif:ui-serif,"New York","PT Serif",Georgia,serif;--stroke:rgba(255,255,255,.13)}*{box-sizing:border-box}
-html{background:#1b1440}
-body{margin:0;min-height:100vh;color:#f6f2ff;font:17px/1.55 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;position:relative;
-background:radial-gradient(900px 700px at 85% 45%,rgba(255,143,177,.24),transparent),radial-gradient(800px 700px at 5% 15%,rgba(110,90,220,.32),transparent),linear-gradient(180deg,#1b1440 0,#38235c 55%,#5a3560 100%)}
-body::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(1.5px 1.5px at 40px 60px,#fff9,transparent),radial-gradient(1px 1px at 210px 150px,#fff8,transparent),radial-gradient(1.5px 1.5px at 330px 40px,#fff6,transparent),radial-gradient(1px 1px at 120px 310px,#fff7,transparent),radial-gradient(1.5px 1.5px at 290px 370px,#fff8,transparent),radial-gradient(1px 1px at 20px 220px,#fff6,transparent);background-size:370px 430px}
-.wrap{position:relative;max-width:640px;margin:0 auto;padding:24px 20px 64px}
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:36px}
-.top a{text-decoration:none;color:rgba(246,242,255,.75);font-weight:600;font-size:15px}
-.tabs{display:flex;padding:3px;border-radius:99px;background:rgba(255,255,255,.07)}
-.tabs a{padding:10px 16px;border-radius:99px}
-.tabs a[aria-current]{color:#ffd89b;background:rgba(255,255,255,.13)}
-.top a:hover{color:#fff}
-.eyebrow{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:#ffd89b}
-h1,h2{font-family:var(--serif);font-weight:600;line-height:1.2;text-wrap:balance}
-h1{font-size:clamp(1.9rem,7vw,2.5rem);margin:0 0 20px}
+:root{color-scheme:dark;--serif:ui-serif,"New York","PT Serif",Georgia,serif;--space:#060409;--gold:#ffd89b;--soft:rgba(255,240,236,.86)}
+*{box-sizing:border-box}
+html{background:var(--space)}
+body{margin:0;min-height:100vh;color:#fff4f0;font:17px/1.55 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;position:relative;overflow-x:hidden}
+body::before{content:"";position:absolute;inset:0;background:
+radial-gradient(1.5px 1.5px at 40px 60px,#fffa,transparent),radial-gradient(1px 1px at 210px 150px,#fff9,transparent),radial-gradient(1.5px 1.5px at 330px 40px,#ffd9ccaa,transparent),radial-gradient(1px 1px at 120px 310px,#fff8,transparent),radial-gradient(1px 1px at 290px 370px,#fff9,transparent),radial-gradient(1px 1px at 20px 220px,#fff7,transparent);background-size:370px 430px}
+.sky{position:absolute;left:0;right:0;top:140px;height:620px;background:var(--space) url(horizon.jpg?v=d6c59ae8) 71% 50%/cover no-repeat;-webkit-mask-image:linear-gradient(transparent,#000 90px,#000 58%,transparent);mask-image:linear-gradient(transparent,#000 90px,#000 58%,transparent)}
+.wrap{position:relative;max-width:1080px;margin:0 auto;padding:24px 20px 72px}
+nav{display:inline-flex;padding:3px;border-radius:99px;background:rgba(40,16,24,.6);border:1px solid rgba(255,255,255,.1)}
+nav a{padding:10px 18px;border-radius:99px;text-decoration:none;color:rgba(255,244,240,.78);font-weight:600;font-size:15px}
+nav a[aria-current]{color:var(--gold);background:rgba(255,255,255,.14)}
+nav a:hover{color:#fff}
+.eyebrow{margin:32px 0 6px;font-size:12px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+.eyebrow span{text-transform:none}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,8.5vw,2.4rem);margin:0}
 h2{font-size:1.25rem;margin:0 0 8px}
-.cabin{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:8.5%;margin:0 0 24px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
-.intro{margin:0 0 24px;color:rgba(246,242,255,.85)}
-section{margin:0 0 14px;padding:20px;border:1px solid var(--stroke);border-radius:24px;background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.07))}
-section p,section ul{margin:0 0 12px;color:rgba(246,242,255,.85)}section>:last-child{margin-bottom:0}
-ul{padding-left:1.15em}li{margin:5px 0}li::marker{color:#ffd89b}
-.mail{display:block;margin-top:16px;padding:15px 18px;border-radius:99px;text-align:center;text-decoration:none;font-weight:600;font-size:clamp(14px,4vw,17px);color:#090a1c;overflow-wrap:anywhere;background:linear-gradient(135deg,#ffd89b,#ff9e7a);box-shadow:0 6px 24px rgba(255,216,155,.3)}
+.intro{margin:440px 0 24px;color:var(--soft);text-shadow:0 1px 12px #060409}
+.intro p{margin:0 0 12px}
+section{margin:0 0 16px;padding:20px 22px;border:1px solid rgba(255,190,170,.16);border-radius:24px;background:linear-gradient(135deg,rgba(74,28,38,.82),rgba(34,14,26,.86))}
+section p,section ul{margin:0 0 12px;color:var(--soft)}section>:last-child{margin-bottom:0}
+ul{padding-left:1.15em}li{margin:5px 0}li::marker{color:#ff9e7a}
+.mail{display:block;margin-top:16px;padding:15px 18px;border-radius:99px;text-align:center;text-decoration:none;font-weight:600;font-size:clamp(14px,4vw,16px);color:#120609;overflow-wrap:anywhere;background:linear-gradient(135deg,#ffd89b,#ff9e7a);box-shadow:0 6px 28px rgba(255,120,80,.35)}
 .mail:hover{filter:brightness(1.06)}
-a:focus-visible{outline:2px solid #ffd89b;outline-offset:3px}
-@media(max-width:360px){.top{gap:8px}.tabs a{padding:10px 9px;font-size:13px}}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 mark{background:#ff8fb1;color:#090a1c;padding:0 4px;border-radius:4px}
+@media(min-width:900px){
+.sky{top:0;height:min(62.5vw,1100px);background-position:50% 0;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.wrap{padding-top:32px}
+header{min-height:calc(min(62.5vw,1100px)*.66 - 80px)}
+.eyebrow{margin-top:clamp(32px,6vw,96px)}
+h1{font-size:clamp(2.8rem,4.6vw,4rem);max-width:8em}
+.intro{margin:20px 0 0;max-width:25em}
+.cards{columns:2;column-gap:16px}section{break-inside:avoid}
+}
 </style>
 </head>
 <body>
+<div class="sky"></div>
 <div class="wrap">
-<nav class="top"><div class="tabs"><a href="index.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></div><div class="tabs"><a href="privacy-uk.html" lang="uk" hreflang="uk" aria-label="Українська">Укр</a><a href="privacy.html" lang="en" hreflang="en" aria-label="English" aria-current="page">Eng</a></div></nav>
-<main>
-<p class="eyebrow">Ginkgo Station</p>
+<header>
+<nav><a href="index.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+<p class="eyebrow">Ginkgo Station · TRAPPIST-1<span>e</span></p>
 <h1>Exoplanet: Privacy Policy</h1>
 <div class="intro">
 <p>Effective date: December 27, 2026</p>
 <p>Exoplanet is a personal journal. It does not collect, send or sell any data.</p>
 </div>
+</header>
+<main class="cards">
 <section>
 <h2>What the app stores</h2>
 <ul><li>Journal entries: the weather you pick, the words you add, and the date</li><li>Your name, if you enter one, plus the language and reminder settings</li><li>Your cabin: stars, furniture and where it stands</li></ul>
